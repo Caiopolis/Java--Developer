@@ -106,5 +106,43 @@
 
   **Aula Relacionamento de Classes 7** - Métodos Abstratos São métodos declarados sem corpo (sem código {}).
 
+ <h2> Java Interface </h2>
+
+   **Aula Interface 1** - Implementação de interfaces para separar responsabilidades e aplicar injeção de dependência. O exemplo calcula o valor de um aluguel com base em duração e taxa.
+
+   **Aula Interface 2** - Interfaces implementadas por classes abstratas e concretas. A aula utiliza a interface Shape para calcular áreas e a classe abstrata AbstractShape para armazenar a cor das figuras.
+
+   **Aula Interface 3** - Herança múltipla de comportamento por meio de interfaces. A classe ComboDevice implementa conjuntamente os comportamentos de Printer e Scanner.
+
+   **Aula Interface 4** - Implementação da interface Comparable para ordenar objetos. Os funcionários são comparados pelo nome e exibidos em ordem por meio de Collections.sort.
+
+   **Aula Interface 5** - Métodos default em interfaces e implementação de políticas diferentes. A aula calcula pagamentos com juros compostos por meio da interface JurosService e da implementação BrazilJurosService.
+
+<h2> Java Exceções e Tratamento de Arquivos </h2>
+
+   **Aula Exceções 1** - Introdução ao try/catch para capturar exceções de índice e entrada inválida sem encerrar o fluxo normal do programa.
+
+   **Aula Exceções 2** - Organização da aplicação em métodos e uso de printStackTrace para visualizar a pilha de chamadas que levou à exceção.
+
+   **Aula Exceções 3** - Uso do bloco finally para executar ações independentes de sucesso ou erro, como fechar um recurso de leitura.
+
+   **Aula Exceções 4** - Criação de exceções personalizadas e aplicação da versão recomendada para validação de reservas, separando exceções de domínio, formatos inválidos e erros inesperados.
+
+   **Aula Arquivos 1** - Uso da classe File com Scanner para ler o conteúdo de arquivos e tratar erros de entrada e saída.
+
+   **Aula Arquivos 2** - Leitura de arquivos com FileReader e BufferedReader para obter linhas de forma mais eficiente.
+
+   **Aula Arquivos 3** - Uso de try-with-resources para abrir e fechar automaticamente o BufferedReader.
+
+   **Aula Arquivos 4** - Escrita de arquivos com BufferedWriter e FileWriter, incluindo a opção de acrescentar conteúdo ao arquivo existente.
+
+   **Aula Arquivos 5** - Manipulação de caminhos, listagem de pastas e arquivos e criação de diretórios com a classe File.
+
+<h2> Java Generics, Set e Map </h2>
+
+   **Aula Generics 1** - Uso de classes genéricas para reutilizar estruturas com segurança de tipos. A aula cria um serviço que adiciona, imprime e recupera valores de um tipo definido na instanciação.
+
+   **Aula Generics 2** - Métodos genéricos com restrição de tipos por meio de extends Comparable e obtenção do maior elemento de uma lista de objetos.
+
  
 em processo...
